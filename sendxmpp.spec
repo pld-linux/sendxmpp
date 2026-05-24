@@ -6,7 +6,7 @@ Summary:	perl-script to send XMPP (jabber) messages
 Summary(pl.UTF-8):	skrypt perlowy do wysyłania wiadomości XMPP (jabber)
 Name:		sendxmpp
 Version:	1.23
-Release:	1
+Release:	2
 License:	GPL v2
 Group:		Development/Languages/Perl
 Source0:	https://github.com/lhost/sendxmpp/archive/v1.23.tar.gz?/%{name}-%{version}.tgz
